@@ -201,3 +201,16 @@ img{max-width:100%}
 [hidden]{display:none!important}
 .skip{position:absolute;left:-9999px;top:0;background:var(--bg);padding:8px 12px;z-index:20}
 .skip:focus{left:16px;top:16px}
+/* privacy policy page */
+.policy .art h2{scroll-margin-top:96px}
+.policy .art h3{font-size:18px;margin-top:24px}
+.policy .art li{margin:.35em 0}
+.policy .art address{font-style:normal;margin:0 0 1em;line-height:1.6}
+.policy .summary{margin-bottom:28px}
+.policy .summary p{margin:0}
+.policy .toc h2{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.policy .toc ol{margin:0;padding-left:1.2em;font-size:15px}
+.policy .toc li{margin:6px 0}
+.policy .toc a{text-decoration:none}
+.policy .toc a:hover{color:var(--brand)}
+@media(max-width:860px){.policy .toc{order:-1}}
